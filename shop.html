@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- HTML5 dokumento deklaracija -->
+<html lang="en">
+<!-- Šakninis elementas -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <meta name="keywords" content="statybos, įrankiai, parduotuvė, prekės, statybinės medžiagos">
+    <link rel="stylesheet" href="css/variables.css">
+    <!-- Bootstrap CSS karkasas -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+    <!-- Parduotuvės puslapio turinys -->
+    <!-- Antraštė su navigacija -->
+    <header>
+        <div class="logo">
+            <img src="photos/logo.png" alt="Logo" style="height: 50px;">
+            <h1>Statybos</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="questions.html">Questions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Produktų sekcija -->
+    <section class="shop-section">
+        <h2>Shop Listings</h2>
+        
+        <div class="product-grid">
+            <!-- Produktų tinklelis su prekėmis -->
+            <div class="product" id="product1">
+                <img src="photos/kopecios.png" alt="Kopecios">
+                <h3>Kopecios pasiekimams</h3>
+                <p>$67.99</p>
+                <button class="btn btn-primary" onclick="addToCart('Kopecios', 67.99)">Add to Cart</button>
+            </div>
+
+            <div class="product" id="product2">
+                <img src="photos/irankis.png" alt="Irankis">
+                <h3>Įrankis kaimynus nervint</h3>
+                <p>$25.01</p>
+                <button class="btn btn-primary" onclick="addToCart('Irankis', 25.01)">Add to Cart</button>
+            </div>
+
+            <div class="product" id="product3">
+                <img src="photos/gerimas.png" alt="Gerimas">
+                <h3>Gėrimas darbo metu atsigauti</h3>
+                <p>$20.50</p>
+                <button class="btn btn-primary" onclick="addToCart('Gerimas', 20.50)">Add to Cart</button>
+            </div>
+
+            <div class="product" id="product4">
+                <img src="photos/kelnes.png" alt="Kelnes">
+                <h3>Kojų dangalas</h3>
+                <p>$12.99</p>
+                <button class="btn btn-primary" onclick="addToCart('Kelnes', 12.99)">Add to Cart</button>
+            </div>
+            <div class="product" id="product5">
+                <img src="photos/klijai.png" alt="Klijai">
+                <h3>Lipnūs klijai</h3>
+                <p>$3.69</p>
+                <button class="btn btn-primary" onclick="addToCart('Klijai', 3.69)">Add to Cart</button>
+            </div>
+            <div class="product" id="product6">
+                <img src="photos/vinis.png" alt="Vinis">
+                <h3>Vinis vardu "Vytis</h3>
+                <p>$0.10</p>
+                <button class="btn btn-primary" onclick="addToCart('Vinis', 12.99)">Add to Cart</button>
+            </div>
+            <div class="product" id="product7">
+                <img src="photos/balionelis.png" alt="Balionėlis">
+                <h3>Paracetamolio formos dekoratyvinis balionėlis</h3>
+                <p>$5.65</p>
+                <button class="btn btn-primary" onclick="addToCart('Balionėlis', 5.65)">Add to Cart</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Puslapio poraštė -->
+    <footer>
+        <p>&copy; 2026 Statybos. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript skriptai -->
+    <script src="scripts/addToCart.js"></script>
+    <script src="scripts/darkmode.js"></script>
+    <script src="scripts/backToTop.js"></script>
+</body>
+</html>
